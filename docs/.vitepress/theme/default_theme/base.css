@@ -1,0 +1,356 @@
+/**
+ * Base Styles
+ * Core styling definitions for VitePress documentation theme
+ * 
+ * 基础样式
+ * VitePress文档主题的核心样式定义
+ * -------------------------------------------------------------------------- */
+
+/**
+ * Reduced Motion Settings
+ * Improves accessibility by reducing animations for users who prefer less motion
+ * 
+ * 减少动画设置
+ * 通过减少动画效果来提高对动画敏感用户的可访问性
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    /* Minimal animation settings for better accessibility
+     * 为提高可访问性设置最小动画效果
+     */
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+}
+
+/**
+ * Box Model Reset
+ * Ensures consistent box sizing across all elements
+ * 
+ * 盒模型重置
+ * 确保所有元素使用统一的盒模型计算方式
+ */
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+/**
+ * Root Element Settings
+ * Basic document-level styling
+ * 
+ * 根元素设置
+ * 文档级别的基本样式
+ */
+html {
+  line-height: 1.4;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%; /* 防止iOS设备上的字体大小自动调整 */
+}
+
+/**
+ * Dark Theme Support
+ * Enables dark mode color scheme
+ * 
+ * 深色主题支持
+ * 启用深色模式配色方案
+ */
+html.dark {
+  color-scheme: dark;
+}
+
+/**
+ * Body Element Styles
+ * Core typography and layout settings
+ * 
+ * 主体元素样式
+ * 核心排版和布局设置
+ */
+body {
+  margin: 0;
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  line-height: 24px;
+  font-family: var(--vp-font-family-base);
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--vp-c-text-1);
+  background-color: var(--vp-c-bg);
+  /* 字体渲染优化 */
+  font-synthesis: style;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/**
+ * Main Content Container
+ * Ensures proper block display
+ * 
+ * 主要内容容器
+ * 确保正确的块级显示
+ */
+main {
+  display: block;
+}
+
+/**
+ * Heading Elements Reset
+ * Normalizes heading styles
+ * 
+ * 标题元素重置
+ * 统一标题样式
+ */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  line-height: 24px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+p {
+  margin: 0;
+}
+
+strong,
+b {
+  font-weight: 600;
+}
+
+/**
+ * Avoid 300ms click delay on touch devices that support the `touch-action`
+ * CSS property.
+ *
+ * In particular, unlike most other browsers, IE11+Edge on Windows 10 on
+ * touch devices and IE Mobile 10-11 DON'T remove the click delay when
+ * `<meta name="viewport" content="width=device-width">` is present.
+ * However, they DO support removing the click delay via
+ * `touch-action: manipulation`.
+ *
+ * See:
+ * - http://v4-alpha.getbootstrap.com/content/reboot/#click-delay-optimization-for-touch
+ * - http://caniuse.com/#feat=css-touch-action
+ * - http://patrickhlauke.github.io/touch/tests/results/#suppressing-300ms-delay
+ */
+a,
+area,
+button,
+[role='button'],
+input,
+label,
+select,
+summary,
+textarea {
+  touch-action: manipulation; /* 消除触摸设备上的300ms点击延迟 */
+}
+
+/**
+ * Link Styling Reset
+ * Removes default link styling
+ * 
+ * 链接样式重置
+ * 移除默认链接样式
+ */
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/**
+ * List Reset
+ * Removes default list styling
+ * 
+ * 列表重置
+ * 移除默认列表样式
+ */
+ol,
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+blockquote {
+  margin: 0;
+}
+
+pre,
+code,
+kbd,
+samp {
+  font-family: var(--vp-font-family-mono);
+}
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block;
+}
+
+figure {
+  margin: 0;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  border: 0;
+  padding: 0;
+  line-height: inherit;
+  color: inherit;
+}
+
+/**
+ * Button Styling
+ * Sets consistent button behavior
+ * 
+ * 按钮样式
+ * 设置一致的按钮行为
+ */
+button {
+  padding: 0;
+  font-family: inherit;
+  background-color: transparent;
+  background-image: none;
+}
+
+button:enabled,
+[role='button']:enabled {
+  cursor: pointer;
+}
+
+/**
+ * Focus States
+ * Defines focus appearance for accessibility
+ * 
+ * 焦点状态
+ * 定义无障碍访问的焦点外观
+ */
+button:focus,
+button:focus-visible {
+  outline: 1px dotted;
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+button:focus:not(:focus-visible) {
+  outline: none !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+input {
+  background-color: transparent;
+}
+
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder {
+  color: var(--vp-c-text-3);
+}
+
+input::-ms-input-placeholder,
+textarea::-ms-input-placeholder {
+  color: var(--vp-c-text-3);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--vp-c-text-3);
+}
+
+/**
+ * Number Input
+ * Removes spinner buttons
+ * 
+ * 数字输入
+ * 移除数字调节按钮
+ */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+textarea {
+  resize: vertical;
+}
+
+select {
+  -webkit-appearance: none;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+p {
+  overflow-wrap: break-word;
+}
+
+/**
+ * Error Overlay
+ * VitePress error display
+ * 
+ * 错误覆盖层
+ * VitePress错误显示
+ */
+vite-error-overlay {
+  z-index: 9999;
+}
+
+/**
+ * Math Equations
+ * MathJax container styling
+ * 
+ * 数学公式
+ * MathJax容器样式
+ */
+mjx-container {
+  overflow-x: auto;
+}
+
+mjx-container > svg {
+  display: inline-block;
+  margin: auto;
+}

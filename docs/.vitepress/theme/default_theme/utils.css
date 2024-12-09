@@ -1,0 +1,23 @@
+/**
+ * Utility Classes
+ * Helper classes for common styling patterns
+ * 
+ * 工具类
+ * 常用样式模式的辅助类
+ * -------------------------------------------------------------------------- */
+
+/* Visually Hidden
+ * Hides elements from the screen while keeping them accessible
+ * 
+ * 视觉隐藏
+ * 隐藏元素的同时保持其可访问性
+ */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  white-space: nowrap;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  overflow: hidden;
+}

@@ -1,0 +1,15 @@
+/**
+ * Code Block Theme Styles
+ * Dark and light theme specific syntax highlighting
+ * 
+ * 代码块主题样式
+ * 深色和浅色主题的语法高亮样式
+ * -------------------------------------------------------------------------- */
+
+.dark .vp-code span {
+  color: var(--shiki-dark, inherit);
+}
+
+html:not(.dark) .vp-code span {
+  color: var(--shiki-light, inherit);
+}

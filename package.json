@@ -1,0 +1,35 @@
+{
+  "name": "fluent-eng",
+  "version": "0.1.0",
+  "description": "A VitePress-powered documentation site for English learning",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "docs:clean": "rm -rf docs/.vitepress/dist docs/.vitepress/cache"
+  },
+  "keywords": [
+    "documentation",
+    "english-learning",
+    "vitepress",
+    "vue"
+  ],
+  "author": {
+    "name": "Your Name"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": "^9.15.0"
+  },
+  "devDependencies": {
+    "vitepress": "^1.5.0",
+    "vue": "^3.5.13"
+  },
+  "dependencies": {
+    "plyr": "^3.7.8",
+    "wavesurfer.js": "^7.8.10"
+  }
+}
