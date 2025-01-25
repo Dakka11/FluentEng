@@ -33,7 +33,7 @@
         <span> / </span>
         <span ref="durationRef">0:00</span>
       </div>
-      <select 
+      <select
         ref="speedRef" 
         class="speed-control"
         @change="handleSpeedChange"
@@ -110,12 +110,7 @@ onMounted(() => {
     cursorWidth: 1,
     height: 80,
     barGap: 2,
-    responsive: true,
-    normalize: true,
-    fillParent: true,
     minPxPerSec: 100,
-    partialRender: true,
-    pixelRatio: 1,
     plugins: []
   })
 
@@ -137,7 +132,7 @@ onMounted(() => {
   })
 
   // 处理拖动时的更新
-  wavesurfer.on('seek', (progress) => {
+  wavesurfer.on('interaction', (progress: number) => {
     updateProgressStyle(progress)
     const currentTime = (wavesurfer?.getDuration() || 0) * progress
     if (timeRef.value) {
@@ -171,10 +166,12 @@ const handleSpeedChange = (event: Event) => {
   wavesurfer?.setPlaybackRate(speed)
 }
 
+// 销毁 wavesurfer 实例
 onBeforeUnmount(() => {
   wavesurfer?.destroy()
 })
 
+// 格式化时间
 const formatTime = (timeInSeconds: number): string => {
   const minutes = Math.floor(timeInSeconds / 60)
   const seconds = Math.floor(timeInSeconds % 60)
@@ -183,6 +180,7 @@ const formatTime = (timeInSeconds: number): string => {
 </script>
 
 <style>
+/* 增强的音频播放器样式 */
 .enhanced-audio-player {
   margin: 1rem 0;
   padding: 1.5rem;
@@ -202,6 +200,7 @@ const formatTime = (timeInSeconds: number): string => {
   transition: all 0.3s ease;
 }
 
+/* 悬停效果 */
 .enhanced-audio-player:hover {
   transform: translateY(-2px);
   box-shadow: 
@@ -211,6 +210,7 @@ const formatTime = (timeInSeconds: number): string => {
     inset -4px -4px 8px rgba(0, 0, 0, 0.05);
 }
 
+/* 波形容器样式 */
 .waveform-container {
   padding: 1rem;
   background: linear-gradient(145deg, #f5f5f5, #ffffff);
@@ -221,6 +221,7 @@ const formatTime = (timeInSeconds: number): string => {
   margin-bottom: 0.5rem;
 }
 
+/* 控制按钮样式 */
 .controls {
   display: flex;
   align-items: center;
@@ -233,6 +234,7 @@ const formatTime = (timeInSeconds: number): string => {
     inset -2px -2px 5px rgba(255, 255, 255, 0.8);
 }
 
+/* 播放按钮样式 */
 .controls button {
   background: linear-gradient(145deg, var(--vp-c-brand), var(--vp-c-brand-dark));
   color: white;
@@ -245,14 +247,14 @@ const formatTime = (timeInSeconds: number): string => {
   align-items: center;
   justify-content: center;
   transition: all 0.2s ease;
-  box-shadow: 
+  box-shadow:
     4px 4px 8px rgba(0, 0, 0, 0.1),
     -4px -4px 8px rgba(255, 255, 255, 0.9);
 }
 
 .controls button:hover {
   transform: scale(1.05);
-  box-shadow: 
+  box-shadow:
     6px 6px 12px rgba(0, 0, 0, 0.12),
     -6px -6px 12px rgba(255, 255, 255, 0.95);
 }
@@ -264,6 +266,7 @@ const formatTime = (timeInSeconds: number): string => {
     inset -2px -2px 5px rgba(255, 255, 255, 0.5);
 }
 
+/* 速度选择样式 */
 .speed-control {
   padding: 0.5rem 1rem;
   border-radius: 8px;
@@ -301,7 +304,8 @@ const formatTime = (timeInSeconds: number): string => {
   width: calc(100% - 2rem);
   height: 8px;
   margin: 0.75rem 1rem;
-  -webkit-appearance: none;
+  -webkit-appearance: none; /* 移除默认的浏览器样式 */
+  appearance: none; /* 移除默认的浏览器样式 */
   background: linear-gradient(145deg, #e6e6e6, #f5f5f5);
   border-radius: 8px;
   cursor: pointer;
@@ -502,4 +506,20 @@ const formatTime = (timeInSeconds: number): string => {
   font-family: monospace;
   color: #666;
 }
+
+/* 深色模式适配 */
+.dark .enhanced-audio-player {
+  background: var(--vp-c-bg);
+}
+
+/* 深色模式下的滑块 */
+.dark .progress-bar::-webkit-slider-thumb {
+  background: linear-gradient(145deg, var(--vp-c-bg-soft), var(--vp-c-bg));
+  border-color: var(--vp-c-brand);
+  box-shadow: 
+    0 2px 6px rgba(0, 0, 0, 0.3),
+    inset 2px 2px 3px rgba(255, 255, 255, 0.1),
+    inset -2px -2px 3px rgba(0, 0, 0, 0.2);
+}
+
 </style>

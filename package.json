@@ -17,7 +17,7 @@
     "vue"
   ],
   "author": {
-    "name": "Your Name"
+    "name": "Jensen Yu"
   },
   "license": "MIT",
   "engines": {
@@ -25,11 +25,14 @@
     "pnpm": "^9.15.0"
   },
   "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.10.2",
+    "markdown-it-task-lists": "^2.1.1",
     "vitepress": "^1.5.0",
     "vue": "^3.5.13"
   },
   "dependencies": {
     "plyr": "^3.7.8",
-    "wavesurfer.js": "^7.8.10"
+    "wavesurfer.js": "^7.8.14"
   }
 }

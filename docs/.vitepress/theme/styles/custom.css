@@ -1,0 +1,66 @@
+/**
+ * @description
+ * CUSTOM STYLES FOR THE THEME
+ * If you want to customize the theme, please update this file.
+ */
+
+/* Styles for content area customization */
+.vp-doc p {
+  line-height: var(--content-line-height);
+  font-size: var(--content-font-size);
+  margin: var(--content-padding);
+  font-family: var(--vp-font-family-content);
+}
+
+/* Styles for dialogue text */
+.vp-doc .dialogue,
+.vp-doc .conversation,
+.vp-doc .transcript {
+  font-family: var(--vp-font-family-content);
+  font-size: var(--content-font-size);
+  line-height: var(--content-line-height);
+}
+
+/* Styles for title customization */
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3,
+.vp-doc h4,
+.vp-doc h5,
+.vp-doc h6 {
+  font-weight: 600;
+  line-height: 1.20;
+  margin: 2rem 0 1.2rem;
+}
+
+/* Styles for list item customization */
+.vp-doc ul,
+.vp-doc ol {
+  line-height: var(--content-line-height);
+  font-size: var(--content-font-size);
+  padding-left: 1.5em;
+  font-family: var(--vp-font-family-content);
+}
+
+/* Styles for blockquote customization */
+.vp-doc blockquote {
+  font-size: var(--content-font-size);
+  line-height: var(--content-line-height);
+  font-style: italic;
+  border-left: 4px solid var(--vp-c-brand);
+  margin: 1em 0;
+  padding: 0.25em 1em;
+  background-color: var(--vp-c-bg-soft);
+  font-family: var(--vp-font-family-content);
+}
+
+/* Styles for table customization */
+.vp-doc table {
+  font-family: var(--vp-font-family-content);
+}
+
+.vp-doc table th,
+.vp-doc table td {
+  font-size: var(--content-font-size);
+  line-height: var(--content-line-height);
+}

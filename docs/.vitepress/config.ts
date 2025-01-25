@@ -1,5 +1,8 @@
 import { defineConfig } from 'vitepress'
 import { fileURLToPath } from 'url'
+import taskListsModule from 'markdown-it-task-lists'
+const taskLists = taskListsModule
+
 
 export default defineConfig({
   title: "FluentEng",
@@ -10,6 +13,19 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/icons/favicon-32x32.png' }],
     ['link', { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/icons/favicon-16x16.png' }],
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/icons/apple-touch-icon.png' }],
+    ['link', { 
+      rel: 'stylesheet',
+      href: 'https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap'
+    }],
+    ['link', { 
+      rel: 'preconnect',
+      href: 'https://fonts.googleapis.com'
+    }],
+    ['link', { 
+      rel: 'preconnect',
+      href: 'https://fonts.gstatic.com',
+      crossorigin: ''
+    }]
   ],
   themeConfig: {
     logo: '/icons/logo.png',
@@ -91,8 +107,9 @@ export default defineConfig({
                     link: '/podcast/daily/elllo/1501+/1536',
                     collapsed: false,
                     items: [
-                      { text: '1536 The Joy of Airports', link: '/podcast/daily/elllo/1501+/1536' },
-                      { text: '1535 Vacation at the Beach', link: '/podcast/daily/elllo/1501+/1535' }
+                      { text: '1532 AI and Robotics', link: '/podcast/daily/elllo/1501+/1532' },
+                      { text: '1535 Vacation at the Beach', link: '/podcast/daily/elllo/1501+/1535' },
+                      { text: '1536 The Joy of Airports', link: '/podcast/daily/elllo/1501+/1536' }
                     ]
                   }
                 ]
@@ -131,11 +148,17 @@ export default defineConfig({
         ]
       }
     ],
-    
+
     // 社交链接
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/your-account' }
-    ]
+      { icon: 'github', link: 'https://github.com/benjame/' }
+    ],
+
+    // 页脚配置
+    footer: {
+      message: '🛠️ Built with VitePress ⚡️',
+      copyright: '© 2024-present Jensen Yu'
+    }
   },
   vite: {
     resolve: {
@@ -151,6 +174,17 @@ export default defineConfig({
           return false
         }
       }
+    }
+  },
+  markdown: {
+    // 启用 GitHub 风格的 Markdown 特性
+    config: (md) => {
+      // 添加 markdown-it-task-lists 插件
+      md.use(taskLists, {
+        enabled: true,
+        label: true,
+        labelAfter: true
+      })
     }
   }
 })
