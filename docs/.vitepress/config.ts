@@ -31,77 +31,80 @@ export default defineConfig({
     logo: '/icons/logo.png',
     // 导航栏
     nav: [
-      { text: '首页', link: '/' },
-      { text: '指南', link: '/guide/' },
-      { text: '场景对话', link: '/dialogue/' },
-      { text: '英语播客', link: '/podcast/' }
+      { text: '🏠 首页', link: '/' },
+      { text: '🛠️ 指南', link: '/guide/' },
+      { text: '🌍 场景对话', link: '/dialogue/' },
+      { text: '🎙️ 英语播客', link: '/podcast/' }
     ],
     
     // 侧边栏
     sidebar: [
       {
-        text: '指南',
+        text: '🛠️ 指南',
         items: [
-          { text: '介绍', link: '/guide/introduction' },
-          { text: '快速开始', link: '/guide/getting-started' }
+          { text: '🎯 介绍', link: '/guide/introduction' },
+          { text: '🚀 快速开始', link: '/guide/getting-started' }
         ]
       },
       {
-        text: '场景对话',
+        text: '🌍 场景对话',
         collapsed: false,
         items: [
-          { text: '场景对话介绍', link: '/dialogue/' },
+          { text: '🎞 场景总览', link: '/dialogue/' },
           {
-            text: '日常生活对话',
+            text: '📷 日常生活',
             collapsed: false,
             items: [
-              { text: '概述', link: '/dialogue/daily-life/' },
-              { text: '餐厅用餐', link: '/dialogue/daily-life/restaurant' },
-              { text: '购物场景', link: '/dialogue/daily-life/shopping' },
-              { text: '交通出行', link: '/dialogue/daily-life/transportation' },
-              { text: '天气交谈', link: '/dialogue/daily-life/weather' }
+              { text: '📋 介绍', link: '/dialogue/daily-life/' },
+              { text: '🍽️ 餐厅用餐', link: '/dialogue/daily-life/restaurant' },
+              { text: '🛍️ 消费购物', link: '/dialogue/daily-life/shopping' },
+              { text: '🚌 交通出行', link: '/dialogue/daily-life/transportation' },
+              { text: '🙋🏻 寒暄闲谈', link: '/dialogue/daily-life/small-talk' },
+              { text: '💪🏻 健身锻炼', link: '/dialogue/daily-life/exercise' }
             ]
           },
           {
-            text: '商务对话',
+            text: '💼 职场商务',
             collapsed: false,
             items: [
-              { text: '概述', link: '/dialogue/business/' },
-              { text: '会议对话', link: '/dialogue/business/meeting' },
-              { text: '邮件往来', link: '/dialogue/business/email' },
-              { text: '演讲展示', link: '/dialogue/business/presentation' },
-              { text: '商务谈判', link: '/dialogue/business/negotiation' }
+              { text: '📋 介绍', link: '/dialogue/business/' },
+              { text: '🗓️ 会议交流', link: '/dialogue/business/meeting' },
+              { text: '📧 邮件往来', link: '/dialogue/business/email' },
+              { text: '🎤 演讲展示', link: '/dialogue/business/presentation' },
+              { text: '🤝 商务洽谈', link: '/dialogue/business/negotiation' },
+              { text: '👨🏻‍💼 求职面试', link: '/dialogue/business/interview' },
             ]
           },
           {
-            text: '旅行对话',
+            text: '🛫️ 旅游出行',
             collapsed: false,
             items: [
-              { text: '概述', link: '/dialogue/travel/' },
-              { text: '酒店住宿', link: '/dialogue/travel/hotel' },
-              { text: '机场出行', link: '/dialogue/travel/airport' },
-              { text: '景点游览', link: '/dialogue/travel/sightseeing' },
-              { text: '餐厅用餐', link: '/dialogue/travel/restaurant' }
+              { text: '📋 介绍', link: '/dialogue/travel/' },
+              { text: '🛏️ 酒店住宿', link: '/dialogue/travel/hotel' },
+              { text: '🛬️ 机场出行', link: '/dialogue/travel/airport' },
+              { text: '🚌 公共交通', link: '/dialogue/travel/public-transport' },
+              { text: '🎢 景点游览', link: '/dialogue/travel/sightseeing' },
+              { text: '🍽️ 餐厅用餐', link: '/dialogue/travel/restaurant' }
             ]
           }
         ]
       },
       {
-        text: '英语播客',
+        text: '🎙 英语播客',
         collapsed: false,
         items: [
-          { text: '播客学习介绍', link: '/podcast/' },
+          { text: '📋 播客学习介绍', link: '/podcast/' },
           {
-            text: '每日英语',
+            text: '🔊 每日英语',
             collapsed: false,
             items: [
-              { text: '概述', link: '/podcast/daily/' },
-              { text: 'ESL Pod', link: '/podcast/daily/esl-pod' },
+              { text: '📋 概述', link: '/podcast/daily/' },
+              { text: '🔊 ESL Pod', link: '/podcast/daily/esl-pod' },
               {
-                text: 'ELLLO',
+                text: '🔊 ELLLO',
                 collapsed: false,
                 items: [
-                  { text: '概述', link: '/podcast/daily/elllo/' },
+                  { text: '📋 概述', link: '/podcast/daily/elllo/' },
                   {
                     text: '1501+',
                     link: '/podcast/daily/elllo/1501+/1536',
@@ -114,35 +117,35 @@ export default defineConfig({
                   }
                 ]
               },
-              { text: '6 Minute English', link: '/podcast/daily/6-minute-english' }
+              { text: '🔊 6 Minute English', link: '/podcast/daily/6-minute-english' }
             ]
           },
           {
-            text: '新闻播客',
+            text: '📰 新闻播客',
             collapsed: false,
             items: [
-              { text: '概述', link: '/podcast/news/' },
+              { text: '📋 概述', link: '/podcast/news/' },
               { text: 'BBC News', link: '/podcast/news/bbc-news' },
               { text: 'CNN News', link: '/podcast/news/cnn-news' },
               { text: 'NPR News', link: '/podcast/news/npr-news' }
             ]
           },
           {
-            text: '故事播客',
+            text: '📖 故事播客',
             collapsed: false,
             items: [
-              { text: '概述', link: '/podcast/story/' },
+              { text: '📋 概述', link: '/podcast/story/' },
               { text: 'StoryNory', link: '/podcast/story/storynory' },
               { text: 'The Moth', link: '/podcast/story/the-moth' }
             ]
           },
           {
-            text: '访谈播客',
+            text: '🎙 访谈播客',
             collapsed: false,
             items: [
-              { text: '概述', link: '/podcast/interview/' },
-              { text: 'TED Radio Hour', link: '/podcast/interview/ted-radio-hour' },
-              { text: 'Fresh Air', link: '/podcast/interview/fresh-air' }
+              { text: '📋 概述', link: '/podcast/interview/' },
+              { text: '🔊 TED Radio Hour', link: '/podcast/interview/ted-radio-hour' },
+              { text: '🔊 Fresh Air', link: '/podcast/interview/fresh-air' }
             ]
           }
         ]

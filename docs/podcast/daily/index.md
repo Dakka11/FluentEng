@@ -6,9 +6,9 @@ description: 日常英语学习播客合集
 
 这里收录了适合日常学习的英语播客节目，这些节目通常时长适中、内容实用、难度适中。
 
-## 推荐播客
+## 🎙 推荐播客
 
-### 6 Minute English
+### 🔊 6 Minute English
 
 - **难度**: ⭐⭐⭐☆☆
 - **时长**: 6分钟/集
@@ -19,7 +19,7 @@ description: 日常英语学习播客合集
   - 每集重点词汇讲解
   - 提供完整文字稿
 
-### ESL Pod
+### 🔊 ESL Pod
 
 - **难度**: ⭐⭐☆☆☆
 - **时长**: 15-20分钟/集
@@ -30,7 +30,7 @@ description: 日常英语学习播客合集
   - 生活实用场景
   - 文化背景介绍
 
-### English Learning for Curious Minds
+### 🔊 English Learning for Curious Minds
 
 - **难度**: ⭐⭐⭐⭐☆
 - **时长**: 20-25分钟/集
@@ -41,7 +41,7 @@ description: 日常英语学习播客合集
   - 提供详细学习笔记
   - 适合进阶学习
 
-## 学习方法
+## 📚 学习方法
 
 1. **选择合适的节目**
 
@@ -59,10 +59,10 @@ description: 日常英语学习播客合集
    - 记录生词和表达
    - 复习重点内容
 
-## 最新更新
+## 📅 最新更新
 
 | 日期       | 节目             | 主题                   | 难度       |
 | ---------- | ---------------- | ---------------------- | ---------- |
-| 2024-03-20 | 6 Minute English | The Future of Work     | ⭐⭐⭐☆☆ |
-| 2024-03-19 | ESL Pod          | Shopping for Groceries | ⭐⭐☆☆☆ |
-| 2024-03-18 | Curious Minds    | The History of Tea     | ⭐⭐⭐⭐☆ |
+| 2024-03-20 | 🔊 6 Minute English | The Future of Work     | ⭐⭐⭐☆☆ |
+| 2024-03-19 | 🔊 ESL Pod          | Shopping for Groceries | ⭐⭐☆☆☆ |
+| 2024-03-18 | 🔊 Curious Minds    | The History of Tea     | ⭐⭐⭐⭐☆ |
