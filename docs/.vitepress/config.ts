@@ -13,15 +13,15 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/icons/favicon-32x32.png' }],
     ['link', { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/icons/favicon-16x16.png' }],
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/icons/apple-touch-icon.png' }],
-    ['link', { 
+    ['link', {
       rel: 'stylesheet',
       href: 'https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap'
     }],
-    ['link', { 
+    ['link', {
       rel: 'preconnect',
       href: 'https://fonts.googleapis.com'
     }],
-    ['link', { 
+    ['link', {
       rel: 'preconnect',
       href: 'https://fonts.gstatic.com',
       crossorigin: ''
@@ -145,7 +145,15 @@ export default defineConfig({
             items: [
               { text: '📋 概述', link: '/podcast/interview/' },
               { text: '🔊 TED Radio Hour', link: '/podcast/interview/ted-radio-hour' },
-              { text: '🔊 Fresh Air', link: '/podcast/interview/fresh-air' }
+              {
+                text: '🔊 Fresh Air',
+                collapsed: false,
+                items: [
+                  { text: '📋 概述', link: '/podcast/interview/fresh-air' },
+                  { text: '🎤 Steve Jobs-Future of the web', link: '/podcast/interview/fresh-air/Steve_Jobs_on_the_Future_of_the_Web' },
+                  { text: '🎤 Steve Jobs-CS is a liberal art', link: '/podcast/interview/fresh-air/Steve_Jobs_Computer_Science_Is_A_Liberal_Art_Archive_I'}
+                ]
+              }
             ]
           }
         ]

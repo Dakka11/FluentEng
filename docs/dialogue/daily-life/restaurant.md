@@ -9,11 +9,11 @@ description: 餐厅场景英语对话练习
 
 ### 1.1 场景对话
 
-**Customer**: Hi, I'd like to make a reservation for tonight.  
-**Staff**: Sure, for how many people?  
-**Customer**: A table for four, please.  
-**Staff**: What time would you like to come in?  
-**Customer**: Around 7:30 PM.  
+**Customer**: Hi, I'd like to make a reservation for tonight.
+**Staff**: Sure, for how many people?
+**Customer**: A table for four, please.
+**Staff**: What time would you like to come in?
+**Customer**: Around 7:30 PM.
 **Staff**: Let me check... Yes, we have a table available at 7:30.
 
 ### 1.2 重点词汇
@@ -28,9 +28,9 @@ description: 餐厅场景英语对话练习
 
 ### 2.1 场景对话
 
-**Waiter**: Are you ready to order?  
-**Customer**: Yes, I'll have the grilled salmon.  
-**Waiter**: How would you like that cooked?  
+**Waiter**: Are you ready to order?
+**Customer**: Yes, I'll have the grilled salmon.
+**Waiter**: How would you like that cooked?
 **Customer**: Medium, please.
 
 ### 2.2 实用表达
